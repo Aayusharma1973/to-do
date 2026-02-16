@@ -1,0 +1,42 @@
+.navbar{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    padding: 5px 10px;
+    align-items: center;
+    color:rgb(255, 251, 251);
+}
+
+.logo{
+    height: 40px;
+    font-size: 20px ;
+    font-weight: bold;
+}   
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.nav-links a{
+    color: rgb(248, 240, 240);
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.nav-links a:hover{
+
+    color: rgb(157, 162, 157);
+}
+.logout-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+}

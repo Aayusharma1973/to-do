@@ -1,0 +1,64 @@
+/* Page background */
+.update-task-page {
+  min-height: calc(100vh - 70px);
+  background-color: #f5f6fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.update-task-card {
+  background-color: #ffffff;
+  width: 420px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.update-task-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Labels */
+.update-task-card label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+/* Inputs */
+.update-task-card input,
+.update-task-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.update-task-card textarea {
+  resize: none;
+}
+
+/* Button */
+.update-task-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #22c55e; /* green */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.update-task-card button:hover {
+  background-color: #16a34a;
+}
